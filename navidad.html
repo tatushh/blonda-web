@@ -166,7 +166,7 @@ dialog.nv-dlg::backdrop{background:rgba(11,35,24,.72)}
   <div class="nv-head"><h2>Así de fácil</h2></div>
   <ol class="nv-steps">
    <li><h3>Elige tu pack o gift card</h3><p>Toca «Lo quiero» y te escribimos por WhatsApp para ayudarte.</p></li>
-   <li><h3>Paga en un solo abono</h3><p>Yape o transferencia BCP a nombre de GuevalMed EIRL.</p></li>
+   <li><h3>Paga en un solo abono</h3><p>Con tarjeta, Yape, depósito o transferencia bancaria.</p></li>
    <li><h3>Recibe tu membresía</h3><p>Te enviamos tu gift card lista para regalar o el detalle de tus sesiones.</p></li>
   </ol>
   <div class="nv-cond">
@@ -177,7 +177,7 @@ dialog.nv-dlg::backdrop{background:rgba(11,35,24,.72)}
     <li>Las gift cards se canjean en cualquier tratamiento de Blonda.</li>
     <li>Sesiones con cita previa, según disponibilidad de agenda.</li>
     <li>Procedimientos médicos con evaluación previa de la doctora.</li>
-    <li>Pago único por adelantado.</li>
+    <li>Pago único por adelantado: tarjeta, Yape, depósito o transferencia bancaria.</li>
    </ul>
   </div>
   <p class="nv-legal">Imágenes referenciales de campaña. Los resultados varían en cada persona; la indicación la da la médica tras la evaluación. Precio tachado = valor regular de cada tratamiento por separado.</p>
@@ -259,7 +259,7 @@ function open(x,push){
  document.getElementById('nvDlgVal').textContent=soles(x.v);document.getElementById('nvDlgPrice').textContent=soles(x.p);
  document.getElementById('nvDlgSave').textContent='Ahorras '+soles(x.v-x.p);
  var a=document.getElementById('nvDlgWa');a.href=wa('Hola, vengo de la web y quiero el pack '+x.n+' 🎄');a.dataset.id=x.id;
- document.getElementById('nvDlgNote').textContent=(MED[x.id]?'Incluye procedimientos médicos: se realizan tras tu evaluación con la doctora. ':'')+'Sesiones con cita previa durante el 2027. Pago único.';
+ document.getElementById('nvDlgNote').textContent=(MED[x.id]?'Incluye procedimientos médicos: se realizan tras tu evaluación con la doctora. ':'')+'Sesiones con cita previa durante el 2027. Pago único con tarjeta, Yape, depósito o transferencia.';
  if(push&&location.hash!=='#'+x.id)history.replaceState(null,'','#'+x.id);
  if(!D.open){if(D.showModal)D.showModal();else D.setAttribute('open','')}
  track('ViewContent',{content_name:x.n,content_category:x.cat,content_ids:[x.id],value:x.p,currency:'PEN'})}
