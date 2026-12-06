@@ -103,6 +103,8 @@ dialog.nv-dlg::backdrop{background:rgba(11,35,24,.72)}
  .nv-dlg__img img{max-height:340px}
 }
 @media (max-width:420px){.nv-gcards{grid-template-columns:1fr}}
+.nv-over .nv-gc .btn,.nv-over #nvDlgWa,.nv-over .nv-save{display:none!important}
+.nv-over .nv-price strong::after{content:" · campaña terminada";font:500 .8rem var(--body);color:var(--ink-soft)}
 </style>
 </head>
 <body>
@@ -271,7 +273,7 @@ function fromHash(){var h=location.hash.slice(1);var x=P.filter(function(p){retu
 window.addEventListener('hashchange',fromHash);fromHash();
 document.querySelectorAll('[data-wa]').forEach(function(a){a.addEventListener('click',function(){track('Contact',{content_name:a.dataset.wa})})});
 var end=new Date('2026-12-31T23:59:59-05:00'),d=Math.ceil((end-new Date())/864e5),cnt=document.getElementById('nvCount');
-if(d>0){cnt.querySelector('b').textContent=d;cnt.lastChild.textContent=d===1?'día para que termine la venta':'días para que termine la venta'}else{cnt.style.display='none'}
+if(d>0){cnt.querySelector('b').textContent=d;cnt.lastChild.textContent=d===1?'día para que termine la venta':'días para que termine la venta'}else{cnt.style.display='none';document.body.classList.add('nv-over');var k=document.querySelector('.nv-hero .lead');if(k)k.textContent='La campaña de Navidad 2026 terminó. Gracias a todas las que se regalaron belleza. Escríbenos por WhatsApp para conocer la promoción del mes.';var c=document.querySelector('.nv-chips');if(c)c.style.display='none'}
 })();
 </script>
 </body>
